@@ -1,0 +1,19 @@
+{
+    "sqltools.connections": [
+        {
+            "pgOptions": {
+                "ssl": {
+                    "rejectUnauthorized": true
+                }
+            },
+            "ssh": "Disabled",
+            "previewLimit": 50,
+            "server": "dpg-dcj2hsbl550s73bgai3g-a.oregon-postgres.render.com",
+            "port": 5432,
+            "driver": "PostgreSQL",
+            "name": "Render-PostGRES",
+            "database": "enterprise_user_9a2e",
+            "username": "enterprise_user_9a2e_user"
+        }
+    ]
+}
